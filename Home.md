@@ -1,0 +1,2 @@
+Welcome to the OnlineBanking-AdminPortal wiki!
+this project was made by following the LE DENG formation on Udemy plateforme: Lien : https://www.udemy.com/build-an-online-bank-with-java-angular-2-spring-and-more/learn/v4/overview
